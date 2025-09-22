@@ -1,0 +1,89 @@
+body{
+	background-color: #E9228E;
+
+		background-image: url("images/backpack.jpg");
+					background-repeat:no-repeat;
+					background-position: bottom right;
+					background-attachment: fixed; 
+					background-size:10%; 
+}
+
+
+header {
+margin-top:0; 
+padding: 3em 1em 2em 1em; 
+text-align: center;
+background-color: rgba(255,255,255,.5);
+background-image: url("images/star.png"); 
+background-repeat: repeat-x; 
+}
+
+h2 {
+	color: #522081; 
+	font-family: serif;
+	font-size: 30px;
+	text-shadow:.2em .2em .3em ; 
+	word-spacing:2px	
+
+}
+
+h2::first-letter {
+  font-size: 1em; 
+  font-weight: bold;
+  color: #ff6347; 
+  float: left; 
+  margin-right: 0.1em;
+}
+
+
+p::first-line {
+  font-weight: bold;
+  color: white; 
+  text-transform: uppercase; 
+}
+
+
+p{
+	font-family: verdana;
+	font-size: 15px;
+	letter-spacing:2px;
+
+}
+
+ul{ font-size: 15px;
+	list-style:none;
+	padding-left:20px;
+
+}
+
+li:before {
+      content: "✿ ";
+      color: #ff69b4; 
+      margin-right: 5px; }
+
+#info {
+background-color:rgba(255,255,255,0.5);
+}
+
+a:link, a:visited, a:active {
+color:yellow;
+}
+
+a:hover {
+	color: orange;
+	text-decoration:none ;
+}
+						
+a:active {color:pink;}
+
+.dark {background-color:black;
+									padding: 40px;
+									margin:80px;
+									border:5px solid red;
+									}
+
+.darknav {color: yellow !important; }
+
+
+					
+					
